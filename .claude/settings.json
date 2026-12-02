@@ -1,0 +1,10 @@
+{
+  "skillOverrides": {
+    "webmcp": "on",
+    "project-skill-trim": "off"
+  },
+  "enabledPlugins": {
+    "pr-review-toolkit@claude-plugins-official": true,
+    "superpowers@anthropic-plugin-directory": true
+  }
+}
