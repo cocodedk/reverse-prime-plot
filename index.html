@@ -7,7 +7,7 @@
     <title>Reverse Prime Plot — plot every number against its digit reversal</title>
     <meta
       name="description"
-      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to ten million, drawn live in the browser."
+      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to 999,999,999, drawn live in the browser."
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://primes.cocode.dk/" />
@@ -23,7 +23,7 @@
     <meta property="og:title" content="Reverse Prime Plot — plot every number against its digit reversal" />
     <meta
       property="og:description"
-      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to ten million, drawn live in the browser."
+      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to 999,999,999, drawn live in the browser."
     />
     <meta property="og:url" content="https://primes.cocode.dk/" />
     <meta property="og:image" content="https://primes.cocode.dk/og.png" />
@@ -40,7 +40,7 @@
     <meta name="twitter:title" content="Reverse Prime Plot — plot every number against its digit reversal" />
     <meta
       name="twitter:description"
-      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to ten million, drawn live in the browser."
+      content="Plot every number against its digit reversal and see which of the pair are prime. Any interval up to 999,999,999, drawn live in the browser."
     />
     <meta name="twitter:image" content="https://primes.cocode.dk/og.png" />
     <meta
@@ -53,7 +53,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Reverse Prime Plot",
-        "description": "Plot every number against its digit reversal and see which of the pair are prime. Any interval up to ten million, drawn live in the browser.",
+        "description": "Plot every number against its digit reversal and see which of the pair are prime. Any interval up to 999,999,999, drawn live in the browser.",
         "url": "https://primes.cocode.dk/",
         "downloadUrl": "https://github.com/cocodedk/reverse-prime-plot",
         "applicationCategory": "EducationalApplication",
@@ -84,6 +84,49 @@
       <a href="fa/" hreflang="fa">FA</a>
     </cocode-head>
     <div id="root"></div>
+    <!-- Static text, outside #root so React never replaces it: what the page is and how to use it,
+         readable without JavaScript. Styled by .about in global.css. -->
+    <section class="about" aria-labelledby="about-title">
+      <h2 id="about-title">What is Reverse Prime Plot?</h2>
+      <p>
+        Reverse Prime Plot is a free page that shows what happens to prime numbers when their digits are
+        written backwards. A prime is a whole number above 1 that only 1 and itself divide evenly, such as 13.
+        Write 13 backwards and you get 31, which is also prime.
+      </p>
+      <p>
+        For every whole number n in the range you choose, the page draws a point at (n, reverse of n). A point
+        appears only when n, its reverse or both are prime.
+      </p>
+      <h3>How to use it</h3>
+      <ol>
+        <li>
+          Enter a start number in From and an end number in To (0 to 999,999,999, both ends included), or pick a
+          ready-made range: 0–50, 0–100 or 0–250.
+        </li>
+        <li>Select Plot interval. A progress bar shows while wide ranges are worked out.</li>
+        <li>
+          Read the markers. A circle's top half is filled when n is prime, its bottom half when the reverse is
+          prime, and the whole circle when both are. Very wide ranges become a dense picture of tiny dots, with a
+          key that explains the colours.
+        </li>
+      </ol>
+      <p>
+        The figures under the plot count the numbers checked and how many are prime. Select Lower at top to flip
+        the vertical axis.
+      </p>
+      <p>
+        Everything is calculated in your browser, so the numbers you type are not sent anywhere. A very wide range
+        can take several seconds and use a lot of memory. Related pages:
+        <a href="/chains/">Chains</a> (prime pairs and repeated subtraction),
+        <a href="/sums/">Sums</a> (a number split into two primes) and
+        <a href="/iran/">Iran</a> (events since 1900 in three calendars).
+      </p>
+      <p>
+        Made by <a href="https://cocode.dk/">cocode.dk</a>. The code is open source under the Apache-2.0 licence
+        on <a href="https://github.com/cocodedk/reverse-prime-plot">GitHub</a>. This page is also available
+        <a href="/fa/" hreflang="fa">in Persian</a>.
+      </p>
+    </section>
     <cocode-foot repo="cocodedk/reverse-prime-plot">
       <a href="https://cocode.dk">cocode.dk</a>
     </cocode-foot>

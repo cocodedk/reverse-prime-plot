@@ -55,3 +55,54 @@ cocode-foot {
   font-family: Vazirmatn, "IBM Plex Sans", sans-serif;
   letter-spacing: normal;
 }
+
+/* The static text under the app (index.html and fa/index.html, outside #root). It lines up
+   with .shell's column and uses the same ink, body colour and hairline rule as the app. */
+.about {
+  border-top: 1px solid #dfe0dc;
+  color: #4a4f4c;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 22px 16px 28px;
+}
+
+.about > * {
+  max-width: 64ch;
+}
+
+.about h2 {
+  color: #12151a;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0 0 10px;
+}
+
+.about h3 {
+  color: #12151a;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 18px 0 6px;
+}
+
+.about p {
+  margin: 0 0 10px;
+}
+
+.about ol {
+  margin: 0 0 10px;
+  padding-inline-start: 22px;
+}
+
+.about li {
+  margin-bottom: 6px;
+}
+
+.about a {
+  color: #12151a;
+}
+
+.about a:hover {
+  color: #1f4bff;
+}
